@@ -58,12 +58,32 @@ let customerId = null;
 function msg(t){document.getElementById("message").textContent=t}
 
 async function signup(){
+async function signup(){
  const name=document.getElementById("name").value.trim();
  const phone=document.getElementById("phone").value.trim();
  const email=document.getElementById("email").value.trim();
  const password=document.getElementById("password").value;
+
  if(!name || !/^[0-9]{10}$/.test(phone) || password.length<8){
-  msg("Enter name, valid mobile number and password of 8+ characters.");return;
+  msg("Enter name, valid mobile number and password of 8+ characters.");
+  return;
+ }
+
+ const {data,error}=await db.auth.signUp({
+  email,
+  password,
+  options:{
+   data:{name,phone}
+  }
+ });
+
+ if(error){
+  msg(error.message);
+  return;
+ }
+
+ msg("Account created! Check your email to confirm registration.");
+}
  }
  const {data,error}=await db.auth.signUp({email,password});
  if(error){msg(error.message);return}
