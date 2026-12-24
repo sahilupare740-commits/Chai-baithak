@@ -58,7 +58,6 @@ let customerId = null;
 function msg(t){document.getElementById("message").textContent=t}
 
 async function signup(){
-async function signup(){
  const name=document.getElementById("name").value.trim();
  const phone=document.getElementById("phone").value.trim();
  const email=document.getElementById("email").value.trim();
