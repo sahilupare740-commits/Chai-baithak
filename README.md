@@ -71,10 +71,8 @@ small{color:#795d46}
 </main>
 
 <script>
-const SUPABASE_URL = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdpY-WZkcm9ic2pzYm1tanp1Z29uIiwicm9s-ZSI6ImFub24iLCJpYXQiOjE3OTgxMTM4Nz-YsImV4cCI6MjExMzY4OTg3Nn0.3IbQw_N-S5j1dT3JpF31kihTP7smiyuK6vXhTzEhezQ8
-";
-const SUPABASE_KEY = "(https://giafdrobsjsbmmjzugon.supabase.co/rest/v1/)";
-
+const SUPABASE_URL = "const SUPABASE_URL = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdpYWZkcm9ic2pzYm1tanp1Z29uIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgxMTM4NzYsImV4cCI6MjExMzY4OTg3Nn0.3IbQw_NS5j1dT3JpF31kihTP7smiyuK6vXhTzEhezQ8";
+const SUPABASE_KEY = "const SUPABASE_URL = "https://giafdrobsjsbmmjzugon.supabase.co";
 const db = supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 let customerId = null;
 
